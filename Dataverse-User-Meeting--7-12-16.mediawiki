@@ -1,0 +1,4 @@
+Barb: Ideally you would put your slides here
+
+Emery: You should create a page for something like "Guided Tutorial"
+
