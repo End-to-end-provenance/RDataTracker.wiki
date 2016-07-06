@@ -1,4 +1,4 @@
-# eeProv Tutorial
+# eeProv Self-Guided Tutorial
 
 After completing this tutorial, you should be able to use R Data Derivation Graphs (DDGs) and the eeProv visualizer to help you understand and debug R scripts.
 
