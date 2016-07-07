@@ -13,4 +13,4 @@ Emery: You should create a page for something like "Guided Tutorial"
 [Self-Guided Tutorial](https://github.com/End-to-end-provenance/RDataTracker/wiki/eeProv-Tutorial)
 
 # Post Tutorial Survey
-After you have completed the tutorial, please take a minute and complete [this survey\(https://docs.google.com/forms/d/1xEBLi7m0A93EazI3A14JP5yMsEtiRpjq2G4Hezf78yY/viewform).
+After you have completed the tutorial, please take a minute and complete [this survey](https://docs.google.com/forms/d/1xEBLi7m0A93EazI3A14JP5yMsEtiRpjq2G4Hezf78yY/viewform).
