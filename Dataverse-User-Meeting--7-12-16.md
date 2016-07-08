@@ -9,9 +9,9 @@ If you are unable to use the USB drives, you have three other options (in order 
 
 2. Download a VMware VM image. **Make this a link**
 
-3. Use your own local R installation. You will need to make sure that you have all of the following packages/software installed:
+3. Use your own local R installation and download the eeProv package for R [here](http://harvardforest.fas.harvard.edu:8080/exist/xquery/data.xq?id=hf091). You will need to make sure that you have all of the following packages/software installed:
 
-* **Thomas, could you please put together a list here from the vagrant image?**
+* **Thomas, could you please put together a list here from the vagrant image? Please include chron for the guided tutorial**
 
 # Introduction and Overview
 Barb: Ideally you would put your slides here
