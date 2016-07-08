@@ -14,7 +14,7 @@ If you are unable to use the USB drives, you have three other options (in order 
 * **Thomas, could you please put together a list here from the vagrant image? Please include chron for the guided tutorial**
 
 # Introduction and Overview
-[Slides](http://www.mtholyoke.edu/~blerner/DataProvence/Talks/Intro.pdf)
+[Slides](https://www.mtholyoke.edu/~blerner/DataProvenance/Talks/Intro.pdf)
 
 # Guided Walkthrough of eeProv Tools
 Emery: You should create a page for something like "Guided Tutorial"
