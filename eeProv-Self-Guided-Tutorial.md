@@ -9,5 +9,5 @@ Data: Majoritarian Democracy undermines truth-finding in deliberative committees
 
 ## Background
 
-You've been recruited to join the research team on this project. The [published paper](http://rap.sagepub.com/content/2/2/2053168015582287.full.pdf+html) has a large number of figures in it, and the team would like to prepare a new edition of the paper, including some minor changes to the figures. When you begin working, you discover that the software you have at your disposal doesn't seem to actually generate the same figures that appear in the paper! Let's see if we can use eeProv to help us figure out what the problem is.
+You've been recruited to join the research team on this project. The [published paper](http://rap.sagepub.com/content/2/2/2053168015582287.full.pdf+html) has a large number of figures in it, and the team would like to prepare a new edition of the paper, including some minor changes to the figures. When you begin working, you discover that the software you have at your disposal doesn't seem to generate the same figures that appear in the paper! Let's see if we can use eeProv to help us figure out what the problem is.
 
