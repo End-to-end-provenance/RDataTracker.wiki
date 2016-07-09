@@ -16,8 +16,8 @@ If you are unable to use the USB drives, you have three other options (in order 
 # Introduction and Overview
 [Slides](https://www.mtholyoke.edu/~blerner/DataProvenance/Talks/Intro.pdf)
 
-# Guided Walkthrough of eeProv Tools
-Emery: You should create a page for something like "Guided Tutorial"
+# eeProv Guided Tutorial
+[Guided Tutorial](https://github.com/End-to-end-provenance/RDataTracker/wiki/eeProv-Guided-Tutorial)
 
 # Hands-on eeProv Exercises
 [Self-Guided Tutorial](https://github.com/End-to-end-provenance/RDataTracker/wiki/eeProv-Self-Guided-Tutorial)
