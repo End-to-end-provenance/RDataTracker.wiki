@@ -3,15 +3,7 @@ We have created a virtual machine image with all the tools you'll need to comple
 
 The VM we are providing requires the most up to date version of Virtual Box. If you do not have Virtual Box installed, you can Download it (for free) from [here](https://www.virtualbox.org/wiki/Downloads). If you have it installed already, please Check for Updates (in the Virtual Box menu).
 
-If you are unable to use the USB drives, you have three other options (in order of preference):
-
-1. Download the virtual box VM image. **Make this a link when we have it**
-
-2. Download a VMware VM image. **Make this a link**
-
-3. Use your own local R installation and download the eeProv package for R [here](http://harvardforest.fas.harvard.edu:8080/exist/xquery/data.xq?id=hf091). You will need to make sure that you have all of the following packages/software installed:
-
-* **Thomas, could you please put together a list here from the vagrant image? Please include chron for the guided tutorial**
+If you are unable to use the USB drives, you can also download the virtual box VM image. **Make this a link when we have it**
 
 # Introduction and Overview
 [Slides](https://www.mtholyoke.edu/~blerner/DataProvenance/Talks/Intro.pdf)
