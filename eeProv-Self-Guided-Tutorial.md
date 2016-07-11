@@ -1,6 +1,6 @@
 # eeProv Self-Guided Tutorial
 
-After completing this tutorial, you should be able to use R Data Derivation Graphs (DDGs) and the eeProv visualizer to help you understand and debug R scripts.
+After completing this tutorial, you should be able to use R Data Derivation Graphs (DDGs) and the eeProv visualizer to help you understand and debug R scripts. We will then be asking for your honest feedback on the functionality and usability of eeProv.  So, we ask you to take notes as you work on reactions and suggestions so that you may include them in the survey we ask you to complete at the end.  Thank you for your help!
 
 This tutorial is based upon the data and analysis from [this commentary](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460298/). The replication tools were obtained from Larsen, Erik Gahner, 2016, "Replication Data for: Commentary on: People search for meaning when they approach a new decade in chronological age. Frontiers in Psychology 6:792.", doi:10.7910/DVN/PLEZWE, Harvard Dataverse, V1 [UNF:6:eA57mOniFswMzgUXUCqgCA==]
 
@@ -12,7 +12,7 @@ You've been recruited to join the research team on this project. Unfortunately t
 
 ## Getting Started
 
-Let's get started by downloading/finding all the code and data used in the paper. **Decide if this is on VM or to be downloaded.**
+You will find the R code and data files for this tutorial in the shared folder on the virtual machine in the folder eeProvTutorial.
 
 The R code is all contained in the file nineender-r.R, and there are a set of nine csv files that accompany it.
 
