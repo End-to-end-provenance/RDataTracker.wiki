@@ -6,3 +6,4 @@
 
 4. The warning is coming from the BMA library (Bayesian model average), and it doesn't look like we can peer inside that function, so we're kind of stuck on that one.
 
+5. It seems that s5.fig.age is the one that is wrong.
