@@ -65,9 +65,11 @@ You'll notice that the code is nicely broken up into individual processing stage
 
 Add these calls to `ddg.start` and `ddg.finish`, and run your script again under the watchful gaze of eeProv (`ddg.run("nineender-r.R")`).
 
-While that's running, so ahead and add other pairs of calls to break the script into logically distinct regions. We ended up with N such chunks, but you may like a different breakdown. Note that you can also nest start/finish pairs.
+While that's running, go ahead and add other pairs of calls to break the script into logically distinct regions. We ended up with nine such chunks, but you may like a different breakdown. Note that you can also nest start/finish pairs.
 
 When your script finishes running, you can display the graph using `ddg.display.ddg()`.
+
+You'll notice that you have some new blue nodes -- these are expandable nodes. Clicking on them shows you the detail within. Clicking on the green start/end nodes lets you collapse the expanded graph.
 
 
 
