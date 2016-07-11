@@ -91,6 +91,20 @@ _Hint #4_ : That was a Query we used before... (remember that you have to save y
 
     6. Which input file is responsible for the erroneous data?
 
+Once you've identified the errant file, let's download it from the [dataverse repository](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/PLEZWE) again and see if perhaps the copy on your appliance got "corrupted."
 
+You'll notice that the file is not available in .csv format. That's OK, let's download the .tab format.  We'll want to convert it to a csv, and we might also like to capture the provenance of that transformation, so let's try another feature of eeProv. We are going to be typing a few R commands into the console and we'd like to keep track of the data derivation. We can do this by bracketing the statements between `ddg.init()` and ddg.save(). Try the following sequence:
+
+    ddg.init()
+
+    tab = read.delim("study-5-pnas-19017.tab")
+
+    write.table(tab,file="study-5-pnas-19017.csv", sep=",")
+
+    ddg.save()
+
+You'll see a message indicating that you've created another data derivation graph. Bring that up in the visualizer, using `ddg.display.ddg()`.
+
+You should see that you've got a nice simple graph showing the transformation.  Let's save that to the database (File->Save to Database).  Now, rerun the analysis, producing a new data derivation graph (`ddg.run("nineender-r.R", display=TRUE)`). Note that you'll have to exit the visualizer to do this.
 
 [[Self Guided Tutorial Answers]]
