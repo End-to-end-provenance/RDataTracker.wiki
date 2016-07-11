@@ -30,7 +30,18 @@ It will take a bit longer to run this time, but be patient! Then, use the graph 
 
 2. From where is the warning message being generated?
 
-__Hint__: Use the small image to the right to scroll over the graph looking for error (red) or file (orange) nodes.
+_Hint #1_: Use the small image to the right to scroll over the graph looking for error (red) or file (orange) nodes.
+
+_Hint #2_: Use the search bar at the top of the screen; select Error to find the warning message; select File to look for input and output files. You can then click on any of the entries in the search results and go directly to that node in the graph.
+
+OK, now that we know what this script is producing, let's look at the output (open it locally on your machine) and compare it to the output in the [original commentary](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460298/). Were you able to reproduce the published figure?
+
+## Digging in a bit deeper
+
+Let's see if we can figure out that warning message. It's kind of buried inside a big graph at the moment; let's see if we can do better. We are going to want to issue queries about where that warning came from. Doing that requires that we save the graph to the database (`File->Save to Database`).
+
+Once you've saved the graph away, now let's try querying for the derivation of that pesky warning message. (Query->Show Value Derivation). After you've selected the script (`nineender-r.R`) and the timestamp, you'll find a selection box that contains all the values you might wish to examine. Select the warning message.  You should now see a subgraph showing exactly how/where that message came from. You can still click on the warning box to see the warnings, but you can now also click on the data values from which it was derived.
+
 
 
 
