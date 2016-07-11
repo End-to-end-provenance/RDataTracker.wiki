@@ -5,9 +5,10 @@ This guided tutorial will introduce you to the eeProv tools.  It assumes that yo
 We’ll start with a very simple example.  Download the following script to your computer and open it in R Studio:  [eeProvCalculateSquare.R](http://harvardforest.fas.harvard.edu/sites/harvardforest.fas.harvard.edu/files/eeprov/eeProvCalculateSquare.R).  This script contains a single function that returns the square of a value.
 
 To run the script and create a DDG (data derivation graph), set the R working directory to the directory where the script is located, use the library function to load the eeProv package, and enter the following commands at the R console:
-
-     `ddg.run(“eeProvCalculateSquare.R”)`
-     `ddg.display.ddg()`
+```
+ddg.run(“eeProvCalculateSquare.R”)
+ddg.display.ddg()
+```
 
 If you like, you can do the same thing with a single command:
 
