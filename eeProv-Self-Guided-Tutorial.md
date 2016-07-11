@@ -25,17 +25,15 @@ Load the eeProv tools and then run the script again, this time under the watchfu
 
 It will take a bit longer to run this time (up to a couple of minutes), but be patient! Then, use the slider on the right to explore the graph. See if you can answer the following questions using only the graph:
 
-1. What does the analysis actually do? That is, does it produce any output?
+    1. What does the analysis actually do? That is, does it produce any output?
 
-2. What are the various parts that comprise the output?
+    2. What are the various parts that comprise the output?
 
-3. From where is the warning message being generated?
+    3. From where is the warning message being generated?
 
 _Hint #1_: Use the small image to the right to scroll over the graph looking for error (red) or file (orange) nodes.
 
 _Hint #2_: Use the search bar at the top of the screen; select Error to find the warning message; select File to look for input and output files. You can then click on any of the entries in the search results and go directly to that node in the graph.
-
-
 
 ## Examining subgraphs
 
@@ -43,13 +41,15 @@ Let's see if we can get a simpler view of that warning message; it's kind of bur
 
 Once you've saved the graph away, let's try querying for the derivation of that pesky warning message. (Query->Show Value Derivation). After you've selected the script (`nineender-r.R`) and the timestamp, you'll find a selection box that contains all the values you might wish to examine. Select the warning message.  You should now see a subgraph showing exactly how/where that message came from. You can still click on the warning box to see the warnings and the data values from which it was derived.
 
-4. Does it look like we're going to be able to address this warning?
+    4. Does it look like we're going to be able to address this warning?
 
 ## Making your graph collapsable and expandable
 
-Viewing that subgraph may have made you long for a somewhat more concise representation of the graph -- wouldn't it be nice if we could create a view of the graph that fit on a single screen, zooming in on more detail when we need it? Let's see if we can make that happen.
+Viewing that subgraph may have made you long for a somewhat more concise representation of the graph -- wouldn't it be nice if we could create a view of the graph that fit on a single screen, zooming in on more detail when we need it? Let's see if we can make that happen. Notice that about three quarters of the way down the graph, there are a a couple of blue nodes (57-transform_data and 65-code_end_digit).  These are expandable nodes and actually represent a more detailed subgraph inside them. Click on the nodes and expand the graph; clicking on the green nodes that appear will collapse the graph back to its original representation.
 
-Exit the visualizer and go back to RStudio. Open up the `nineender-r.R` file. File->Open.
+eeProv automatically creates expandable nodes for functions that it can examine (i.e., that are written in R). But perhaps you want to add some structure to the graph absent functions. Let's see how to do that.
+
+Exit the visualizer and go back to RStudio. Open up the `nineender-r.R` file. (File->Open)
 
 You'll notice that the code is nicely broken up into individual processing stages. eeProv lets us add some annotations that will reflect those stages in the graphs we generate. The two functions you'll want to use are `ddg.start(label)` and `ddg.finish(label)`. Let's say that we want to group all the data input operations together. We could please a ddg.start at line 29 and ddg.finish at line 41. That might look something like this:
 
@@ -69,7 +69,7 @@ You'll notice that the code is nicely broken up into individual processing stage
 
 Add these calls to `ddg.start` and `ddg.finish`, and run your script again under the watchful gaze of eeProv (`ddg.run("nineender-r.R")`).
 
-While that's running, go ahead and add other pairs of calls to break the script into logically distinct regions. We ended up with nine such chunks, but you may like a different breakdown. Note that you can also nest start/finish pairs.
+While that's running, go ahead and add other pairs of calls to break the script into logically distinct regions. It's important that the strings passed to `ddg.start` and `ddg.finish` are identical, as that's how eeProv matches them up. When we added such annotations, we ended up with nine such chunks, but you may like a different breakdown. Note that you can also nest start/finish pairs.
 
 When your script finishes running, you can display the graph using `ddg.display.ddg()`.
 
@@ -77,7 +77,11 @@ You'll notice that you have some new blue nodes -- these are expandable nodes. C
 
 ## Hey, did we generate the correct output?
 
-OK, now that we know what this script is producing, let's look at the output (open it locally on your machine) and compare it to the output in the [original commentary](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460298/). Were you able to reproduce the published figure?
+OK, now that you're feeling more comfortable finding your way around data derivation graphs, let's look at the output in the file results.jpeg (open it locally on your machine). Compare the image to the Figure 1 in the [original commentary](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460298/). Were you able to reproduce the published figure?
+
+If your code works like ours, one of the figures is not correct.
+
+    5. Which data item in the graph corresponds to the incorrect output?
 
 
 
