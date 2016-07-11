@@ -20,9 +20,8 @@ Open RStudio and let's run the script, as is, using `source("nineender-r.R")`.  
 
 Load the eeProv tools and then run the script again, this time under the watchful eye of eeProv, displaying the graph afterwards:
 
-`library(RDataTracker)`
-
-`ddg.run("nineender-r.R",display=TRUE)`
+    library(RDataTracker)
+    ddg.run("nineender-r.R",display=TRUE)`
 
 It will take a bit longer to run this time, but be patient! Then, use the graph to learn a few things about this analysis. See if you can answer the following questions using only the graph:
 
@@ -36,11 +35,39 @@ _Hint #2_: Use the search bar at the top of the screen; select Error to find the
 
 OK, now that we know what this script is producing, let's look at the output (open it locally on your machine) and compare it to the output in the [original commentary](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460298/). Were you able to reproduce the published figure?
 
-## Digging in a bit deeper
+## Examining subgraphs
 
-Let's see if we can figure out that warning message. It's kind of buried inside a big graph at the moment; let's see if we can do better. We are going to want to issue queries about where that warning came from. Doing that requires that we save the graph to the database (`File->Save to Database`).
+Let's see if we can get a simpler view of that warning message; it's kind of buried inside a big graph at the moment. We are going to want to issue queries about where that warning came from. Doing that requires that we save the graph to the database (`File->Save to Database`).
 
-Once you've saved the graph away, now let's try querying for the derivation of that pesky warning message. (Query->Show Value Derivation). After you've selected the script (`nineender-r.R`) and the timestamp, you'll find a selection box that contains all the values you might wish to examine. Select the warning message.  You should now see a subgraph showing exactly how/where that message came from. You can still click on the warning box to see the warnings, but you can now also click on the data values from which it was derived.
+Once you've saved the graph away, now let's try querying for the derivation of that pesky warning message. (Query->Show Value Derivation). After you've selected the script (`nineender-r.R`) and the timestamp, you'll find a selection box that contains all the values you might wish to examine. Select the warning message.  You should now see a subgraph showing exactly how/where that message came from. You can still click on the warning box to see the warnings and the data values from which it was derived.
+
+## Making your graph collapsable and expandable
+
+Viewing that subgraph may have made you long for a somewhat more concise representation of the graph -- wouldn't it be nice if we could create a view of the graph that fit on a single screen, zooming in on more detail when we need it? Let's see if we can make that happen.
+
+Exit the visualizer and go back to RStudio. Open up the `nineender-r.R` file. File->Open.
+
+You'll notice that the code is nicely broken up into individual processing stages. eeProv lets us add some annotations that will reflect those stages in the graphs we generate. The two functions you'll want to use are `ddg.start(label)` and `ddg.finish(label)`. Let's say that we want to group all the data input operations together. We could please a ddg.start at line 29 and ddg.finish at line 41. That might look something like this:
+
+    ddg.start("Read Data")
+    s1.w1 <- read.csv("wvs-w1.csv")
+    s1.w2 <- read.csv("wvs-w2.csv")
+    s1.w3 <- read.csv("wvs-w3.csv")
+    s1.w4 <- read.csv("wvs-w4.csv")
+    s1.w5 <- read.csv("wvs-w5.csv")
+    s1.w6 <- read.csv("wvs-w6.csv")
+    
+    ## Load AH data and create age and nine-ender variables
+    ### AH
+    s1.ah <- read.csv("study-1-pnas-18886.csv")
+    s1.ah$NineEnd <- ifelse(s1.ah$NineEnd == 9, 1, 0)
+    ddg.finish("Read Data")
+
+Add these calls to `ddg.start` and `ddg.finish`, and run your script again under the watchful gaze of eeProv (`ddg.run("nineender-r.R")`).
+
+While that's running, so ahead and add other pairs of calls to break the script into logically distinct regions. We ended up with N such chunks, but you may like a different breakdown. Note that you can also nest start/finish pairs.
+
+When your script finishes running, you can display the graph using `ddg.display.ddg()`.
 
 
 
