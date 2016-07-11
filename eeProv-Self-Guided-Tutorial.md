@@ -107,4 +107,8 @@ You'll see a message indicating that you've created another data derivation grap
 
 You should see that you've got a nice simple graph showing the transformation.  Let's save that to the database (File->Save to Database).  Now, rerun the analysis, producing a new data derivation graph (`ddg.run("nineender-r.R", display=TRUE)`). Note that you'll have to exit the visualizer to do this.
 
+How does the `results.jpeg` file look?
+
+Congratulations!  You are now an experienced eeProv user.
+
 [[Self Guided Tutorial Answers]]
