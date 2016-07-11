@@ -21,7 +21,7 @@ Open RStudio and create a new project in the eeProvTutorial folder (File->New Pr
 Load the eeProv tools and then run the script again, this time under the watchful eye of eeProv, displaying the graph afterwards:
 
     library(RDataTracker)
-    ddg.run("nineender-r.R",display=TRUE)`
+    ddg.run("nineender-r.R",display=TRUE)
 
 It will take a bit longer to run this time (up to a couple of minutes), but be patient! Then, use the slider on the right to explore the graph. See if you can answer the following questions using only the graph:
 
