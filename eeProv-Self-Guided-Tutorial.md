@@ -111,4 +111,7 @@ How does the `results.jpeg` file look?
 
 Congratulations!  You are now an experienced eeProv user.
 
+# Post Tutorial Survey
+After you have completed the tutorial, please take a minute and complete [this survey](https://docs.google.com/forms/d/1xEBLi7m0A93EazI3A14JP5yMsEtiRpjq2G4Hezf78yY/viewform).
+
 [[Self Guided Tutorial Answers]]
