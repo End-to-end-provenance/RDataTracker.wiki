@@ -24,9 +24,9 @@ In the DDG, procedural nodes (connected by blue arrows) show the individual step
 In the DDG, data nodes (connected by red arrows) represent intermediate data values that may be created by one step and then used as input to one or more subsequent steps.  Click on a data node to see its value.
 
 To step through execution of the script, use the following command:
-
-     `ddg.run(“eeProvCalculateSquare.R”, debug=TRUE)`
-
+```
+     ddg.run(“eeProvCalculateSquare.R”, debug=TRUE)
+```
 Each time you press Enter, the next command to be executed will be displayed in the R console.  To see the DDG for the last command executed, enter “d” or “D” followed by Enter.
 
 For longer scripts you may wish to set breakpoints where you can stop execution and examine the DDG. This can be done by inserting “ddg.breakpoint()” at one or more places in the script.  Alternatively you can set breakpoints at the R command line.  For example, the following command:
