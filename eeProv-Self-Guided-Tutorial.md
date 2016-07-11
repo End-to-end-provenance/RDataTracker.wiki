@@ -12,7 +12,7 @@ You've been recruited to join the research team on this project. Unfortunately t
 
 ## Getting Started
 
-You will find the R code and data files for this tutorial in the shared folder on the virtual machine in the folder `tutorial`.
+You will find the R code and data files for this tutorial in the tutorial folder on the Desktop of the virtual machine.
 
 The R code is all contained in the file nineender-r.R, and there are a set of nine csv files that accompany it.
 
