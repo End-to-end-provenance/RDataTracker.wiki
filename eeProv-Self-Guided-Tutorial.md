@@ -16,3 +16,23 @@ Let's get started by downloading/finding all the code and data used in the paper
 
 The R code is all contained in the file nineender-r.R, and there are a set of nine csv files that accompany it.
 
+Open RStudio and let's run the script, as is, using `source("nineender-r.R")`.  You will see that the package loads several libraries and then outputs a message and a warning. Let's see what we can learn about this from the data derivation graph, rather than wading through the code.
+
+Load the eeProv tools and then run the script again, this time under the watchful eye of eeProv, displaying the graph afterwards:
+
+`library(RDataTracker)`
+
+`ddg.run("nineender-r.R",display=TRUE)`
+
+It will take a bit longer to run this time, but be patient! Then, use the graph to learn a few things about this analysis. See if you can answer the following questions using only the graph:
+
+1. What does the analysis actually do? That is, does it produce any output?
+
+2. From where is the warning message being generated?
+
+__Hint__: Use the small image to the right to scroll over the graph looking for error (red) or file (orange) nodes.
+
+
+
+
+
