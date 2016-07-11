@@ -3,7 +3,7 @@ We have created a virtual machine image with all the tools you'll need to comple
 
 The VM we are providing requires the most up to date version of Virtual Box. If you do not have Virtual Box installed, you can Download it (for free) from [here](https://www.virtualbox.org/wiki/Downloads). If you have it installed already, please Check for Updates (in the Virtual Box menu).
 
-If you are unable to use the USB drives, you can also download the virtual box VM image. **Make this a link when we have it**
+If you are unable to use the USB drives, you can also download the virtual box VM image from [here](http://www.eecs.harvard.edu/~margo/eeProv.ova)
 
 # Introduction and Overview
 [Slides](https://www.mtholyoke.edu/~blerner/DataProvenance/Talks/Intro.pdf)
