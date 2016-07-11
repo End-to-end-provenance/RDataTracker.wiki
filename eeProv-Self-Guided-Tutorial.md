@@ -83,6 +83,14 @@ If your code works like ours, one of the figures is not correct.
 
     5. Which data item in the graph corresponds to the incorrect output?
 
+OK, can you obtain the subgraph that shows where this item came from?
+
+_Hint #3_ : It seems that you want to "Show Value Derivation."
+
+_Hint #4_ : That was a Query we used before... (remember that you have to save your graphs to the database before you can query them).
+
+    6. Which input file is responsible for the erroneous data?
+
 
 
 [[Self Guided Tutorial Answers]]
