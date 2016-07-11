@@ -11,8 +11,9 @@ ddg.display.ddg()
 ```
 
 If you like, you can do the same thing with a single command:
-
-     `ddg.run(“eeProvCalculateSquare.R”, display=TRUE)`
+```
+ddg.run(“eeProvCalculateSquare.R”, display=TRUE)
+```
 
 Note that you’ll need to close the DDG visualizer (DDG Explorer) before continuing to work in R.
 
