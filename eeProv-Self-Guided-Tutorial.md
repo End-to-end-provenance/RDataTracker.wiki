@@ -1,6 +1,6 @@
 # eeProv Self-Guided Tutorial
 
-After completing this tutorial, you should be able to use R Data Derivation Graphs (DDGs) and the eeProv visualizer to help you understand and debug R scripts. We will then be asking for your honest feedback on the functionality and usability of eeProv.  So, we ask you to take notes as you work on reactions and suggestions so that you may include them in the survey we ask you to complete at the end.  Thank you for your help!
+After completing this tutorial, you should be able to generate and use R Data Derivation Graphs (DDGs) and the eeProv visualizer to help you understand and debug R scripts. We will then be asking for your honest feedback on the functionality and usability of eeProv.  So, we ask you to take notes as you work on reactions and suggestions so that you may include them in the survey we ask you to complete at the end.  Thank you for your help!
 
 This tutorial is based upon the data and analysis from [this commentary](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460298/). The replication tools were obtained from Larsen, Erik Gahner, 2016, "Replication Data for: Commentary on: People search for meaning when they approach a new decade in chronological age. Frontiers in Psychology 6:792.", doi:10.7910/DVN/PLEZWE, Harvard Dataverse, V1 [UNF:6:eA57mOniFswMzgUXUCqgCA==]
 
@@ -16,30 +16,34 @@ You will find the R code and data files for this tutorial in the shared folder o
 
 The R code is all contained in the file nineender-r.R, and there are a set of nine csv files that accompany it.
 
-Open RStudio and let's run the script, as is, using `source("nineender-r.R")`.  You will see that the package loads several libraries and then outputs a message and a warning. Let's see what we can learn about this from the data derivation graph, rather than wading through the code.
+Open RStudio and create a new project in the eeProvTutorial folder (File->New Project->Existing Directory). Now, run the script in the console window, using `source("nineender-r.R")`.  You will see that the package loads several libraries and then outputs a message and a warning. Let's see what we can learn about this from the data derivation graph, rather than by digging into the code.
 
 Load the eeProv tools and then run the script again, this time under the watchful eye of eeProv, displaying the graph afterwards:
 
     library(RDataTracker)
     ddg.run("nineender-r.R",display=TRUE)`
 
-It will take a bit longer to run this time, but be patient! Then, use the graph to learn a few things about this analysis. See if you can answer the following questions using only the graph:
+It will take a bit longer to run this time (up to a couple of minutes), but be patient! Then, use the slider on the right to explore the graph. See if you can answer the following questions using only the graph:
 
 1. What does the analysis actually do? That is, does it produce any output?
 
-2. From where is the warning message being generated?
+2. What are the various parts that comprise the output?
+
+3. From where is the warning message being generated?
 
 _Hint #1_: Use the small image to the right to scroll over the graph looking for error (red) or file (orange) nodes.
 
 _Hint #2_: Use the search bar at the top of the screen; select Error to find the warning message; select File to look for input and output files. You can then click on any of the entries in the search results and go directly to that node in the graph.
 
-OK, now that we know what this script is producing, let's look at the output (open it locally on your machine) and compare it to the output in the [original commentary](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460298/). Were you able to reproduce the published figure?
+
 
 ## Examining subgraphs
 
 Let's see if we can get a simpler view of that warning message; it's kind of buried inside a big graph at the moment. We are going to want to issue queries about where that warning came from. Doing that requires that we save the graph to the database (`File->Save to Database`).
 
-Once you've saved the graph away, now let's try querying for the derivation of that pesky warning message. (Query->Show Value Derivation). After you've selected the script (`nineender-r.R`) and the timestamp, you'll find a selection box that contains all the values you might wish to examine. Select the warning message.  You should now see a subgraph showing exactly how/where that message came from. You can still click on the warning box to see the warnings and the data values from which it was derived.
+Once you've saved the graph away, let's try querying for the derivation of that pesky warning message. (Query->Show Value Derivation). After you've selected the script (`nineender-r.R`) and the timestamp, you'll find a selection box that contains all the values you might wish to examine. Select the warning message.  You should now see a subgraph showing exactly how/where that message came from. You can still click on the warning box to see the warnings and the data values from which it was derived.
+
+4. Does it look like we're going to be able to address this warning?
 
 ## Making your graph collapsable and expandable
 
@@ -71,7 +75,9 @@ When your script finishes running, you can display the graph using `ddg.display.
 
 You'll notice that you have some new blue nodes -- these are expandable nodes. Clicking on them shows you the detail within. Clicking on the green start/end nodes lets you collapse the expanded graph.
 
+## Hey, did we generate the correct output?
 
+OK, now that we know what this script is producing, let's look at the output (open it locally on your machine) and compare it to the output in the [original commentary](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460298/). Were you able to reproduce the published figure?
 
 
 
