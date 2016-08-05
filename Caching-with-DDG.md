@@ -9,6 +9,7 @@ ddg.cache.on()
 ddg.cache.off()
 ```
 
+The default is off.
 Once ddg.cache is turned on, simply execute ddg.run as normal.
 
 The first time caching is turned on for the script, it will build a cache directory. This directory is called /cache, and is located in the folder of the script file. Within /cache will be another folder with the script name appended to _cache. Within that folder you can find the cache built for this script
@@ -20,4 +21,15 @@ If ddg.cache is still turned on, then any further re-executions of the script wi
 * meta.txt: This shows every object loaded from or saved to cache, along with details on the objects saved to cache
 * /db: This folder is where all the hashed objects are stored
   * tracking.txt: This file is used to track all the objects stored in /db
+* /ddg: This folder is where all files used to compare and trace commands are stored. This includes:
+  * dnodes.csv
+  * edges.csv
+  * pnodes.csv
+  * sourced-scripts.csv
+
+##My Attempt to Explain How ddg.cache Works
+
+
+
+
 
