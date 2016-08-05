@@ -1,5 +1,7 @@
 #Caching in DDG
 Author: Siqing (Alex) Liu, Amherst College
+Date Created: August 5, 2016
+Last Edited: August 5, 2016 Alex Liu
 
 ##How To Use
 To turn caching on or off, there are two functions:
@@ -28,7 +30,8 @@ If ddg.cache is still turned on, then any further re-executions of the script wi
   * sourced-scripts.csv
 
 ##My Attempt to Explain How ddg.cache Works
-
+###The Basic Logic
+The DDG collects an amazing amount of information on the script. However, the first problem I encountered was an accurate way to compare two scripts. 
 
 
 
