@@ -1,4 +1,3 @@
-#Caching in DDG
 Author: Siqing (Alex) Liu, Amherst College
 Date Created: August 5, 2016
 Last Edited: August 5, 2016 Alex Liu
