@@ -1,4 +1,4 @@
-*The following are presentation given at a Dataverse users meeting at the Harvard Medical School in July 2016. It covers general data provenance background, how to use RDataTracker and how to use the associated provenance graph visualizer (DDG Explorer).*
+*The following are materials for a workshop organized at the Dataverse users meeting at the Harvard Medical School in July 2016. It covers general data provenance background, how to use RDataTracker and how to use the associated provenance graph visualizer (DDG Explorer).*
 
 # Infrastructure
 We have created a virtual machine image with all the tools you'll need to complete this tutorial. We have USB drives with the VM installed, or you can download the VM from <here>, or you can explicitly install all the tools locally on your machine. We encourage you to use the VM image we provide as that will ensure that you have exactly the software we expect you to have.
