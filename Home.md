@@ -1,3 +1,3 @@
-Welcome to the RDataTracker wiki!
+# Welcome to the RDataTracker wiki!
 
-[[Dataverse User Meeting  7/12/16]]
+If you would like to learn more about data provenance in general and specifically how to use RDataTracker, please see our [[About Data Provenance]] and the tutorial pages.
