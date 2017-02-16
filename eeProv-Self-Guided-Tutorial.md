@@ -16,6 +16,8 @@ You will find the R code and data files for this tutorial in the tutorial folder
 
 The R code is all contained in the file nineender-r.R, and there are a set of nine csv files that accompany it.
 
+**NOTE: this tutorial was a part of a workshop. If you don't have the virtual machine and would still like to conduct the tutorial on your own, you can obtain the ninender-r.R script [here](https://raw.githubusercontent.com/End-to-end-provenance/fp-meaning/master/R/nineender-r.R).**
+
 Open RStudio and create a new project in the eeProvTutorial folder (File->New Project->Existing Directory). Now, run the script in the console window, using `source("nineender-r.R")`.  You will see that the package loads several libraries and then outputs a message and a warning. Let's see what we can learn about this from the data derivation graph, rather than by digging into the code.
 
 Load the eeProv tools and then run the script again, this time under the watchful eye of eeProv, displaying the graph afterwards:
