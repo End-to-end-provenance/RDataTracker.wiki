@@ -1,3 +1,6 @@
+# Workflows
+DDGExplorer and RDataTracker now support workflows. A workflow is similar to the data derivation graph (DDG) produced by DDGExplorer, with a few key differences. Instead of displaying the connection between code and functions within a single R script, a workflow instead shows the connections between multiple R scripts by way of file reads and writes. For example, if one R script writes to a csv file and another reads from the same csv file, the two R scripts will be connected in the workflow via the common csv file that they access. Workflows can contain an arbitrary number of nodes and edges, and each node can have multiple edges attached to it.
+
 # Hashtable.json
 RDataTracker builds up a hashtable over time in the form of hashtable.json, which can be used to check the hashes of files read and written by R scripts run by the user. This hashtable is created and modified in the .ddg directory in the user's home directory. If the program cannot access or create this directory, it instead will write the hashtable to the current working directory.
 Additionally, each time the hashtable is written to, any previous entries in the hashtable with the same ddg path as new entries will be overwritten. This is because if there are previous entries with the same ddg path as new entries, the ddg information for the old entries will have been overwritten.
@@ -13,6 +16,12 @@ The hashtable.json file contains the information needed to construct workflows. 
 * ReadWrite: Whether this file was read from or written to by the script located at ScriptPath. There are two possible values for this field: “read” or “write.”
 * Timestamp: The timestamp of the file's access. Used in DDGExplorer to fetch file information.
 * Value: The relative path to the csv data for the specific node of the file in its associated DDG. This field is currently unused by DDGExplorer. If the ScriptPath points to a python script, this field will be an empty string.
+
+## Related Functions
+* .ddg.hashtable.write()
+This function takes the data frame of file access information that has been built up over time, converts them to JSON format, and writes them out to a hashtable.json file. This file is located by default in the .ddg folder in the user's home directory. If the file cannot be created in this location, a hashtable.json file will instead be created in the user's working directory. Note that DDGExplorer will only read the hashtable.json folder located in the user's home/.ddg directory.
+* .ddg.hashtable.cleanup(hashtable.json)
+This function is called during ddg.run, before .ddg.hashtable.write. It takes in the hashtable.json file and reads it in as a data frame. It then subsets the data frame in order to remove any entries that have been overwritten by RDataTracker. An entry is overwritten if it has a matching path to a ddg folder.
 
 ## When the Hashtable Will be Modified
 * The hashtable is created or modified whenever the function ddg.run is used. This functionality can be disabled by adding the argument save.hashtable = FALSE to ddg.run.
