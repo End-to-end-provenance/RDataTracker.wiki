@@ -1,4 +1,4 @@
-# Workflows
+# Workflow
 DDGExplorer and RDataTracker now support workflows. A workflow is similar to the data derivation graph (DDG) produced by DDGExplorer, with a few key differences. Instead of displaying the connection between code and functions within a single R script, a workflow instead shows the connections between multiple R scripts by way of file reads and writes. For example, if one R script writes to a csv file and another reads from the same csv file, the two R scripts will be connected in the workflow via the common csv file that they access. Workflows can contain an arbitrary number of nodes and edges, and each node can have multiple edges attached to it.
 
 # Hashtable.json
@@ -18,9 +18,9 @@ The hashtable.json file contains the information needed to construct workflows. 
 * Value: The relative path to the csv data for the specific node of the file in its associated DDG. This field is currently unused by DDGExplorer. If the ScriptPath points to a python script, this field will be an empty string.
 
 ## Related Functions
-* .ddg.hashtable.write()
+* .ddg.hashtable.write().
 This function takes the data frame of file access information that has been built up over time, converts them to JSON format, and writes them out to a hashtable.json file. This file is located by default in the .ddg folder in the user's home directory. If the file cannot be created in this location, a hashtable.json file will instead be created in the user's working directory. Note that DDGExplorer will only read the hashtable.json folder located in the user's home/.ddg directory.
-* .ddg.hashtable.cleanup(hashtable.json)
+* .ddg.hashtable.cleanup(hashtable.json).
 This function is called during ddg.run, before .ddg.hashtable.write. It takes in the hashtable.json file and reads it in as a data frame. It then subsets the data frame in order to remove any entries that have been overwritten by RDataTracker. An entry is overwritten if it has a matching path to a ddg folder.
 
 ## When the Hashtable Will be Modified
