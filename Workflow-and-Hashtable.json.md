@@ -17,6 +17,18 @@ The hashtable.json file contains the information needed to construct workflows. 
 * Timestamp: The timestamp of the file's access. Used in DDGExplorer to fetch file information.
 * Value: The relative path to the csv data for the specific node of the file in its associated DDG. This differs from nodepath in that it does not include the DDG directory in the path. This field is currently unused by DDGExplorer. If the ScriptPath points to a python script, this field will be an empty string.
 
+## Variables
+These variables are modified using .ddg.set() and .ddg.get().
+
+* ddg.infilenodes. This is the list of files read by the R script being run. This list is built up through calls in .ddg.create.file.read.nodes.and.edges.
+
+* ddg.outfilenodes. This is the list of files written by the R script being run. This list is built up through calls in .ddg.create.file.write.nodes.and.edges.
+
+* ddg.hashtable. This is the data frame containing file reads and writes of the R script being run.
+
+* ddg.hasfilenodes. This is a boolean which denotes whether there are any file accesses made by the R script being run.
+
+
 ## Related Functions
 * .ddg.hashtable.write().
 This function takes the data frame of file access information that has been built up over time, converts them to JSON format, and writes them out to a hashtable.json file. This file is located by default in the .ddg folder in the user's home directory. If the file cannot be created in this location, a hashtable.json file will instead be created in the user's working directory. Note that DDGExplorer will only read the hashtable.json folder located in the user's home/.ddg directory.
